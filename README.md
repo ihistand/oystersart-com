@@ -9,5 +9,5 @@ npm run build
 ```
 
 - Page: `app/page.tsx` — full-bleed hero (`public/hero.jpg`) + wordmark + tagline.
-- Deploy: Vercel project `oystersart-com` (push `main` to deploy).
+- Deploy: Vercel project `oystersart-com` (push `master` to deploy).
 - DNS: Route 53 zone `oystersart.com` — apex + `www` → Vercel (apex canonical).

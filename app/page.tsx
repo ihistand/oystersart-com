@@ -14,7 +14,7 @@ export default function Home() {
       <div className="hero__scrim" />
       <div className="hero__content">
         <h1 className="hero__title">Oysters&nbsp;Art</h1>
-        <p className="hero__tagline">Original works — site coming soon.</p>
+        <p className="hero__tagline">Turning Tides Into Treasures</p>
       </div>
     </main>
   )
